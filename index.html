@@ -1,0 +1,59 @@
+
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contatos - Exemplo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Lista de Contatos</h1>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <!-- Card do formulário -->
+      <section class="card form-card">
+        <h2>Adicionar Novo Contato</h2>
+        <form id="contactForm" class="form">
+          <label>
+            Nome:
+            <input type="text" name="name" placeholder="Nome" />
+          </label>
+
+          <label>
+            Cidade:
+            <input type="text" name="city" placeholder="Cidade" />
+          </label>
+
+          <label>
+            Telefone:
+            <input type="tel" name="phone" placeholder="(00) 00000-0000" />
+          </label>
+
+          <label>
+            URL da Foto:
+            <input type="url" name="photo" placeholder="https://..." />
+          </label>
+
+          <button type="button" class="btn-add">Adicionar</button>
+        </form>
+      </section>
+
+      <!-- Card da lista de contatos -->
+      <section class="card list-card">
+        <h2>Contatos Salvos</h2>
+        <div class="contacts-list" id="contactsList">
+            <script src="script.js"></script>
+          <!-- Os contatos serão adicionados via API/script -->
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

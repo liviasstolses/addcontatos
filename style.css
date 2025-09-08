@@ -1,0 +1,147 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f3f5f7;
+  color: #222;
+}
+
+/* Topbar azul */
+.topbar {
+  background: #03459b;
+  padding: 14px 0;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+}
+.topbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+.topbar h1 {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Layout central */
+.page { padding: 32px 0; }
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 28px;
+  padding: 0 18px;
+}
+
+/* Card base */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(18,28,45,0.06);
+  border: 1px solid rgba(18,28,45,0.04);
+}
+
+/* Títulos */
+.form-card h2,
+.list-card h2 {
+  color: #2b5aa6;
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+/* Formulário */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.form label {
+  font-size: 13px;
+  color: #4b5563;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form input {
+  height: 36px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(27,31,35,0.1);
+  background: #fbfdff;
+  outline: none;
+  font-size: 14px;
+}
+.form input:focus {
+  box-shadow: 0 0 0 3px rgba(24,119,242,0.08);
+  border-color: rgba(24,119,242,0.3);
+}
+
+/* Botão verde */
+.btn-add {
+  margin-top: 6px;
+  height: 40px;
+  background: #00b03b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(20,194,79,0.12);
+}
+.btn-add:active { transform: translateY(1px); }
+
+/* Lista de contatos */
+.list-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 360px;
+}
+.contacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 420px;
+  padding: 10px;
+  background: #fafafa;
+}
+
+/* Cada contato */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #eee;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.contact-item:hover {
+  background: #f0f4f9;
+}
+.contact-item img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.contact-item .info {
+  display: flex;
+  flex-direction: column;
+}
+.contact-item .info strong {
+  font-size: 14px;
+  color: #222;
+}
+.contact-item .info span {
+  font-size: 12px;
+  color: #555;
+}
